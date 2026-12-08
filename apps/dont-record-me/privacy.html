@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Privacy and local data handling policy for Don’t Record Me.">
+  <title>Don’t Record Me — Privacy</title>
+  <style>
+    :root{color-scheme:dark;--bg:#080908;--surface:#171810;--text:#f5f3e9;--muted:#b9b8a6;--yellow:#f5d82e;--line:#464535}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 system-ui,-apple-system,sans-serif}main{max-width:820px;margin:auto;padding:30px 24px 64px}.brand{display:flex;align-items:center;gap:16px}.brand img{width:58px;height:58px;object-fit:contain}.eyebrow{margin:0;color:var(--yellow);font:12px/1.5 ui-monospace,monospace;letter-spacing:.12em}h1{margin:6px 0;font-size:clamp(32px,6vw,52px);line-height:1.05;letter-spacing:-.035em}h2{margin:0 0 12px;font-size:25px;line-height:1.2}p{margin:10px 0}section{margin-top:28px;padding:24px;border:1px solid var(--line);background:var(--surface)}ul{padding-left:22px}li+li{margin-top:10px}.muted,footer{color:var(--muted)}.contact-email{color:var(--yellow);font-weight:700}a{color:var(--yellow);text-underline-offset:4px}a:focus-visible{outline:3px solid var(--yellow);outline-offset:5px}footer{margin-top:34px;font-size:14px}@media(max-width:480px){main{padding:20px 18px 44px}section{padding:20px}}
+  </style>
+</head>
+<body>
+<main>
+  <header class="brand">
+    <img src="./logo.png" alt="Don’t Record Me radar and glasses logo" width="58" height="58">
+    <div><p class="eyebrow">DON’T RECORD ME / PRIVACY</p><h1>Privacy and local data</h1></div>
+  </header>
+  <p class="muted">Updated 8 December 2026. Publisher: Saurav Tomar.</p>
+  <p>This policy explains the information Don’t Record Me handles on your iPhone and how you can manage it. It also explains what happens when you visit this support website or contact us.</p>
+
+  <section aria-labelledby="scope">
+    <h2 id="scope">What the app does</h2>
+    <p>Don’t Record Me passively receives Bluetooth advertisements that iOS makes available while the app is open and active. It does not pair with or connect to nearby devices, inspect cameras or identify a wearer.</p>
+    <p>Advertised product-name hints are possible, unverified hypotheses. Names can be missing, changed or spoofed. A match cannot establish smart glasses, a camera or recording; no match cannot rule them out. Signal strength does not provide reliable distance or direction. Scanning pauses when the app is inactive or in the background.</p>
+  </section>
+
+  <section aria-labelledby="local">
+    <h2 id="local">Information handled on your iPhone</h2>
+    <p>Don’t Record Me has no account system, advertising, analytics SDK, custom server or cloud synchronization. The app does not upload encounter history.</p>
+    <ul>
+      <li><strong>Ordinary Bluetooth broadcasts:</strong> temporarily displayed during a scan. Unknown observations are not saved to encounter history.</li>
+      <li><strong>Possible encounters:</strong> locally stored advertised name, Apple-provided device identifier, first and last observation times, signal strength, observation count, possible family hypothesis, reasons and rule identifier.</li>
+      <li><strong>Local labels and mute associations:</strong> saved at your request. Associations are unverified, and identifiers may change.</li>
+      <li><strong>Preferences:</strong> local notification choices, snooze, retention and onboarding state.</li>
+      <li><strong>Sample devices:</strong> clearly labeled demonstration fixtures. Sample mode does not scan, deliver system notifications or write sample observations into live history.</li>
+    </ul>
+    <p>Apple’s Core Bluetooth identifier is not a public MAC address or a permanent identifier for a person. The app does not map observations to people. Names and personal labels can contain sensitive context; avoid entering unnecessary personal information.</p>
+  </section>
+
+  <section aria-labelledby="retention">
+    <h2 id="retention">Storage, retention and deletion</h2>
+    <p>The app stores encounter history and preferences in a local file, applies iOS data protection until first user authentication, and marks the store excluded from device backups. It does not synchronize that store with iCloud. The store is accessible to the app after the first unlock; do not treat this as protection from someone with access to an unlocked iPhone.</p>
+    <p>Choose 7, 30 or 90 days of encounter retention. The default is 30 days, with a maximum of 20,000 encounter records. Expired records are pruned when the app runs and reads or writes the store. An app that is not running cannot immediately delete an expired record. Increasing retention does not recover removed records.</p>
+    <p>Settings → Delete all encounter history removes the local encounter log after confirmation. It preserves labels, mute associations and preferences. Device loss or reinstallation can remove data. There is no cloud restore or export feature, and the app does not promise recovery.</p>
+  </section>
+
+  <section aria-labelledby="permissions">
+    <h2 id="permissions">Permissions and Apple services</h2>
+    <p>Bluetooth permission is requested when you start a real scan. The app does not request camera, microphone, contacts or location access for this Bluetooth-only scope.</p>
+    <p>Notifications are optional. Local encounter alerts requests iOS notification authorization; Include name-only hints is a separate opt-in needed for the current possible-only matcher. You can disable alerts, mute a local association or snooze for 1 or 8 hours. Notifications can show a possible-signal message on your lock screen according to your iOS settings. They never confirm recording.</p>
+    <p>The app uses local notifications through iOS, not a custom push server. Apple operates the App Store, purchase, download and operating-system services under its own policies. This policy does not claim that Apple’s services never use a network. The app uses a single paid App Store download, without subscriptions, in-app purchases or payment SDKs.</p>
+  </section>
+
+  <section aria-labelledby="contact">
+    <h2 id="contact">Privacy questions and support</h2>
+    <p class="contact-email"><a href="mailto:saurav@xagi.in">saurav@xagi.in</a></p>
+    <p>Saurav Tomar publishes Don’t Record Me. If you choose to email support, your email provider and the support mailbox will process the information you send. Avoid sending device identifiers, nearby names, encounter records or other personal information unless necessary.</p>
+    <p>This support website has no forms, scripts, cookies or added analytics. It is hosted by GitHub Pages. GitHub logs and stores visitors’ IP addresses for security purposes, including visits made without a GitHub account. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. This website hosting is separate from the app’s local Bluetooth processing.</p>
+  </section>
+
+  <footer>
+    <p><a href="index.html">Back to support</a></p>
+    <p>Publisher: Saurav Tomar · Contact: <a href="mailto:saurav@xagi.in">saurav@xagi.in</a>. If this policy changes, the updated date on this page will change.</p>
+  </footer>
+</main>
+</body>
+</html>
