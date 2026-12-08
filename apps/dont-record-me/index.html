@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Support and scan limits for Don’t Record Me, an iPhone Bluetooth awareness utility.">
+  <title>Don’t Record Me — Support</title>
+  <style>
+    :root{color-scheme:dark;--bg:#080908;--surface:#171810;--text:#f5f3e9;--muted:#b9b8a6;--yellow:#f5d82e;--line:#464535}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,sans-serif}main{max-width:820px;margin:auto;padding:30px 24px 64px}.brand{display:flex;align-items:center;gap:18px}.brand img{width:76px;height:76px;object-fit:contain}.eyebrow{margin:0;color:var(--yellow);font:12px/1.5 ui-monospace,monospace;letter-spacing:.12em}h1{margin:5px 0;font-size:clamp(30px,6vw,56px);line-height:1.04;letter-spacing:-.04em}h2{margin:0 0 12px;font-size:24px;line-height:1.2}p{margin:10px 0}a{color:var(--yellow);text-underline-offset:4px}a:focus-visible{outline:3px solid var(--yellow);outline-offset:5px}section{margin-top:30px;padding:24px;border:1px solid var(--line);background:var(--surface)}.intro{max-width:660px;margin-top:30px;font-size:21px}.muted,footer{color:var(--muted)}.contact-email{color:var(--yellow);font-weight:700}details{border-top:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:650}details:last-child{padding-bottom:0}footer{margin-top:34px;font-size:14px}code{font:14px ui-monospace,monospace}@media(max-width:480px){main{padding:20px 18px 44px}section{padding:20px}.brand{gap:12px}.brand img{width:58px;height:58px}}
+  </style>
+</head>
+<body>
+<main>
+  <header class="brand">
+    <img src="./logo.png" alt="Don’t Record Me radar and glasses logo" width="76" height="76">
+    <div><p class="eyebrow">SIGNAL CONSOLE / SUPPORT</p><h1>Don’t Record Me</h1></div>
+  </header>
+  <p class="intro">Understand the Bluetooth signals your iPhone can receive. Keep possible encounter history and your controls on your iPhone.</p>
+  <p class="muted">Foreground scanning only. A name hint cannot confirm smart glasses, a camera, a person or recording.</p>
+
+  <section aria-labelledby="contact">
+    <h2 id="contact">Contact support</h2>
+    <p class="contact-email"><a href="mailto:saurav@xagi.in">saurav@xagi.in</a></p>
+    <p>Email us for help with the app or questions about your local data.</p>
+    <p class="muted">When contacting support, describe the issue and your iPhone model, iOS version and app version. Avoid sending nearby device names, identifiers, encounter logs, personal labels or other sensitive information unless necessary. There is no in-app log-upload feature.</p>
+  </section>
+
+  <section aria-labelledby="help">
+    <h2 id="help">Common questions</h2>
+    <details><summary>Why are no signals shown?</summary><p>Check that Bluetooth is on, that the app has Bluetooth permission in iOS Settings, and that a scan is running with the app open and active. iOS controls which advertisements are available. Not every device advertises a usable name or signal.</p></details>
+    <details><summary>Does a possible hint mean someone is recording?</summary><p>No. Advertised names can be absent, changed or spoofed. A possible name hint is an unverified hypothesis. It does not establish that glasses, a camera or recording are present. No match does not establish that an area is camera-free.</p></details>
+    <details><summary>Does scanning run in the background?</summary><p>No. Scanning pauses when the app is inactive or in the background. Don’t Record Me does not provide continuous background coverage.</p></details>
+    <details><summary>How do I manage history?</summary><p>In Settings, choose 7, 30 or 90 days of retention. The default is 30 days, with at most 20,000 encounter records. Delete all encounter history removes the encounter log after confirmation; it preserves local labels, mute associations and preferences. Expired records are pruned when the app runs and accesses its store.</p></details>
+    <details><summary>Why are optional alerts not appearing?</summary><p>Enable Local encounter alerts and allow notifications in iOS Settings. Include name-only hints is a separate opt-in for the current possible-only matcher. Muting, snooze and the alert cooldown can prevent repeated notifications. Alerts never confirm recording.</p></details>
+    <details><summary>Can I try the app without Bluetooth access?</summary><p>Choose Try sample devices on first launch, or Try demo from Scan. Sample mode is clearly labeled, does not scan, does not deliver system notifications and does not save sample observations to live history.</p></details>
+    <details><summary>Is there a recurring subscription?</summary><p>One paid App Store download includes all implemented features. There are no subscriptions, in-app purchases or in-app upgrades. App Store purchase and download support is handled through Apple.</p></details>
+  </section>
+
+  <footer>
+    <p><a href="privacy.html">Privacy and data handling</a></p>
+    <p>Publisher: Saurav Tomar · Updated 8 December 2026.</p>
+    <p>The app interface is English. No Bluetooth signal can confirm recording.</p>
+  </footer>
+</main>
+</body>
+</html>
